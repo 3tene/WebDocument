@@ -46,57 +46,6 @@ Control キーを押しながら3teneアイコンをクリック。<br>
 Control キーを押しながら3teneアイコンをクリック。<br>
 メニューの「開く」を選択。表示されたダイアログでも「開く」を選択して起動する。</p>
 </blockquote>
-<h3 id="3tene-が起動中のロゴ表示の後に止まってしまいます">3tene が起動中のロゴ表示の後に止まってしまいます。</h3>
-<blockquote>
-<p>2019/01/18 フェイストラッキングが原因の起動不具合を修正。<br>
-2019/04/12 録音機器が原因の起動不具合を修正。<br>
-<br>
-最新の 3tene を試してみてください。</p>
-</blockquote>
-<h3 id="3tene-が起動中に強制終了されます">3tene が起動中に強制終了されます。</h3>
-<blockquote>
-<p>2019/08/09 動画保存機能が原因で強制終了される問題の対策を導入しました。<br>
-<br>
-ESC キーを押しながら 3tene を起動すると動画保存機能が無効になり起動する場合があります。<br>
-起動するようになった場合は 3tene をインストールしたフォルダに<br>
-「動画無効.txt」もしくは「DisableMovie.txt」を作成すると（中身はカラでOK）<br>
-常に動画保存機能が無効になります。<br>
-<br>
-動画保存を行いたい場合は別途 OBS をインストールして 3tene を録画してください。</p>
-</blockquote>
-<h3 id="3tene-の起動中にエラーが表示されます">3tene の起動中にエラーが表示されます。</h3>
-<blockquote>
-<p>最新の 3tene を試してみてください。<br>
-<br>
-もし起動中に「Initialize Setting Error !!」が表示された場合は<br>
-設定 → システム → 全設定のリセット<br>
-で全設定をクリアすると改善する場合があります。</p>
-</blockquote>
-<h3 id="3tene-pro版-が起動中に強制終了されます">3tene (Pro版) が起動中に強制終了されます。</h3>
-<blockquote>
-<p>SteamVR の動作が不安定な場合に起こる事があるようです。<br>
-SteamVR を終了し、VR 機器の接続（認識）を切った状態で起動してみてください。</p>
-</blockquote>
-<h3 id="フェイストラッキングが動作しません-3tene-ver-1系">フェイストラッキングが動作しません！ (3tene ver 1系)</h3>
-<blockquote>
-<p>右側メニューのフェイストラッキングの開始ボタンは押していますか？<br>
-動作中は緑色に変化します。<br>
-<font color="Red">※押し忘れている場合が多いです。</font><br>
-<br>
-<img src="image/menu_face.png" alt="画像" title="顔認識ON"><br>
-<br>
-また、アバターの調整で使用したいウェブカメラが指定されているかも確認してください。<br>
-確認方法は<a href="ft_webcamera.html">こちら</a>を参照してください。</p>
-</blockquote>
-<h3 id="フェイストラッキングの開始ボタンが無効状態で押せません">フェイストラッキングの開始ボタンが無効状態で押せません！</h3>
-<blockquote>
-<p>最新の 3tene を試してみてください。<br>
-<br>
-3tene が VRM の読み込みに失敗すると発生します。<br>
-<br>
-VCランタイム 2015-2019 (x64) をインストールすると改善する可能性があります。<br>
-<a href="https://support.microsoft.com/ja-jp/help/2977003/the-latest-supported-visual-c-downloads" target="_blank">Visual C++ 再頒布可能パッケージ 2015-2019</a>より vc_redist.x64.exe をダウンロードしてください。</p>
-</blockquote>
 <h3 id="以前は動作していたのにフェイストラッキングが動作しなくなりました">以前は動作していたのにフェイストラッキングが動作しなくなりました</h3>
 <blockquote>
 <p>USB接続のウェブカメラを使用していませんか？<br>
@@ -162,6 +111,17 @@ Mac のウェブカメラ起動時間は長い為、タイムアウトする事�
 <font color="Red">セキュリティソフトによってカメラがガードされている</font>場合もありますので<br>
 追加したセキュリティソフトのカメラ設定も確認してください。</p>
 </blockquote>
+<h3 id="フェイストラッキングが動作しません-3tene-ver-1系">フェイストラッキングが動作しません！ (3tene ver 1系)</h3>
+<blockquote>
+<p>右側メニューのフェイストラッキングの開始ボタンは押していますか？<br>
+動作中は緑色に変化します。<br>
+<font color="Red">※押し忘れている場合が多いです。</font><br>
+<br>
+<img src="image/menu_face.png" alt="画像" title="顔認識ON"><br>
+<br>
+また、アバターの調整で使用したいウェブカメラが指定されているかも確認してください。<br>
+確認方法は<a href="ft_webcamera.html">こちら</a>を参照してください。</p>
+</blockquote>
 <h3 id="windows-でウェブカメラを２つ接続しましたがどちらか片方しか動作しません">Windows でウェブカメラを２つ接続しましたがどちらか片方しか動作しません。</h3>
 <blockquote>
 <p>下記のデバイスの組み合わせで同時使用が出来ないのを確認しています。<br>
@@ -175,21 +135,16 @@ BUFFALO BSW200MBK (デバイス名：USB_Camera → 標準ドライバ)<br>
 <br>
 <font color="Red">ウェブカメラの同時使用については<a href="DeviceWebCamera.html">こちら</a>を参照してください。</font></p>
 </blockquote>
-<h3 id="フェイストラッキングを使うとモデルの頭が回転します">フェイストラッキングを使うとモデルの頭が回転します。</h3>
+<h3 id="pc-とスマホ-iphone-の-3teneftmocopiアプリ-と接続できません">PC とスマホ (iPhone の 3teneFT、mocopiアプリ) と接続できません。</h3>
 <blockquote>
-<p>2019/03/29 顔が回転してしまう不具合を修正。<br>
-2019/08/09 再度修正を行いました。<br>
-最新の 3tene を試してみてください。</p>
-</blockquote>
-<h3 id="iphonex-にインストールした-3teneft-と接続できません">iPhoneX にインストールした 3teneFT と接続できません。</h3>
-<blockquote>
-<p>下記の２点を確認してください。<br>
-・iPhoneX と PC が同じルーターに接続されている。<br>
+<p>下記の３点を確認してください。<br>
+・PC と iPhone が同じルーター (SSID) に接続されている。<br>
 ・3tene (PC) セキュリティソフトでファイアウォールが適切に設定されている。<br>
+・ルーターが機器間通信を許可している。<br>
 <br>
 <font color="Red">特にファイアウォールの設定を行っていないケースが多いです。</font><br>
 <br>
-接続方法については<a href="ft_iphone.html">こちら</a>を参照してください。</p>
+ネットワーク設定の確認については<a href="network.html">こちら</a>を参照してください。</p>
 </blockquote>
 <h3 id="iphonex-にインストールした-3teneft-がプチフリーズします">iPhoneX にインストールした 3teneFT がプチフリーズします。</h3>
 <blockquote>
@@ -243,18 +198,6 @@ LeapMotion が動かない場合は<a href="leapmotion.html">ソフトウェア�
 専用ソフトウェアのインストール後に 3tene を起動します。<br>
 3tene → アバターの調整 → 設定タブ → 操作方法を「LeapMotion」に変更します。</p>
 </blockquote>
-<h3 id="leapmotion-の鏡の動作が正しく反映されません">LeapMotion の鏡の動作が正しく反映されません。</h3>
-<blockquote>
-<p>今後、修正を行う予定です。</p>
-</blockquote>
-<h3 id="azure-kinect-が正常に動作しません">Azure Kinect が正常に動作しません。</h3>
-<blockquote>
-<p>「Visual Studio 2015 の Visual C++ 再頒布可能パッケージ」がインストールされている必要があります。<br>
-また、3teneKinect を日本語が含まれるパスに配置すると正常に動作せず、プレビューが真っ白になります。<br>
-<font color="Blue">※日本語のアカウント名を使用している場合には特に注意してください。</font><br>
-Kinect は USB 3.x に対応したポートに接続する必要があります。（USB 2.0 では Kinect を認識しません。）<br>
-NVIDIA 製のグラフィックボードが必要になります。（GeForce GTX 1070 など。Intel、AMD 非対応。）</p>
-</blockquote>
 <h3 id="perception-neuron-が動作しません">Perception Neuron が動作しません。</h3>
 <blockquote>
 <p>別途、Axis Neuron (PRO) のインストールが必要です。<br>
@@ -267,28 +210,6 @@ Axis Neuron を起動したまま 3tene を起動します。<br>
 3tene → アバターの調整 → 設定 → 操作方法を「PerceptionNeuron」に変更します。<br>
 <br>
 <a href="PerceptionNeuron.html">Perception Neuronについて</a></p>
-</blockquote>
-<h3 id="vr-が動作しません">VR が動作しません。</h3>
-<blockquote>
-<p>別途、SteamVR のインストールが必要です。<br>
-<br>
-SteamVR のインストール後に 3tene を起動します。<br>
-3tene → アバターの調整 → 設定 → 操作方法を「VR」に変更します。<br>
-3tene → 設定 → VR → ゴーグルやトラッカーの部位設定を行います。</p>
-</blockquote>
-<h3 id="htc-vive-から-htc-vive-pro-に交換したら動きません">HTC Vive から HTC Vive Pro に交換したら動きません。</h3>
-<blockquote>
-<p>SteamVR が極端に古い場合はアップデートが必要です。<br>
-<br>
-アップグレード版でゴーグルとリンクボックスを交換した場合は<br>
-コントローラの再ペアリングをする必要があります。<br>
-<br>
-フルセット版の場合はペアリングとルームの再設定が必要です。</p>
-</blockquote>
-<h3 id="realsense--nuitrack-が動作せずプレビューが真っ白です">RealSense + Nuitrack が動作せず、プレビューが真っ白です。</h3>
-<blockquote>
-<p>アクティベーションが完了していないか他のソフトと競合しています。<br>
-<a href="Nuitrack.html">こちら</a> で手順を確認してください。</p>
 </blockquote>
 <h3 id="動画保存を行うと音声が記録されません">動画保存を行うと音声が記録されません。</h3>
 <blockquote>
@@ -346,12 +267,6 @@ OBSで「空の名前でウインドウを表示」にチェックすると、�
 <img src="image/quality_vroid.png" alt="画像" title="クオリティ"><br>
 <font color="Blue">※VRoid Studio でパーカーを使用している場合。</font></p>
 </blockquote>
-<h3 id="自作した-vrm-の表情を変更すると目や口が２重に表示されてしまいます">自作した VRM の表情を変更すると目や口が２重に表示されてしまいます。</h3>
-<blockquote>
-<p>3tene では VR に対応している為、VRM は First Person に対応している必要があります。<br>
-VRM を First Person に対応させるか、「Third Person Only」に設定変更を行い、<br>
-First Person を無効にしてください。</p>
-</blockquote>
 <h3 id="アバターの頭や顔のパーツが描画されません">アバターの頭や顔のパーツが描画されません。</h3>
 <blockquote>
 <p>シーンカメラがアバターに近いと発生するようです。<br>
@@ -359,19 +274,6 @@ DirectX 11 に対応している GPU (内蔵グラフィック) だと発生し�
 <br>
 2019/03/14 強制描画を行うオプションを追加しました。（標準でON）<br>
 最新の 3tene を試してみてください。</p>
-</blockquote>
-<h3 id="intel-core-2000-番台の内蔵グラフィックを使用していますが描画が崩れる事があります">Intel Core 2000 番台の内蔵グラフィックを使用していますが描画が崩れる事があります。</h3>
-<blockquote>
-<p>Intel Core 2000 番台に搭載されている GPU (内蔵グラフィック) は対象外となります。<br>
-<br>
-Intel Core シリーズの内蔵グラフィックを使用する場合は 4000 番台以降が対応となります。<br>
-※MacBook (Pro, Air 含む) 2011、2012 は対象外となります。<br>
-<br>
-デスクトップPCであればグラフィックボード(GPU) を追加する事で改善される可能性はありますが、<br>
-グラフィックボードの追加および交換は自己責任となります。<br>
-<font color="Blue">※DirectX 11 以降に対応したグラフィックボードを使用してください。</font><br>
-<br>
-<a href="required.html">動作環境</a></p>
 </blockquote>
 <h3 id="背景のウェブカメラに仮想ウェブカメラを指定すると黒画面表示になります">背景のウェブカメラに仮想ウェブカメラを指定すると黒画面表示になります。</h3>
 <blockquote>
@@ -395,10 +297,110 @@ Perception Neuron の場合はアバター調整の「設定」→「全ての�
 入っていると失敗します。<br>
 日本語が含まれないパスにファイルを移動してから読み込みを行ってください。</p>
 </blockquote>
+<h3 id="3tene-が起動中のロゴ表示の後に止まってしまいます">3tene が起動中のロゴ表示の後に止まってしまいます。</h3>
+<blockquote>
+<p>2019/01/18 フェイストラッキングが原因の起動不具合を修正。<br>
+2019/04/12 録音機器が原因の起動不具合を修正。<br>
+<br>
+最新の 3tene を試してみてください。</p>
+</blockquote>
+<h3 id="3tene-が起動中に強制終了されます">3tene が起動中に強制終了されます。</h3>
+<blockquote>
+<p>2019/08/09 動画保存機能が原因で強制終了される問題の対策を導入しました。<br>
+<br>
+ESC キーを押しながら 3tene を起動すると動画保存機能が無効になり起動する場合があります。<br>
+起動するようになった場合は 3tene をインストールしたフォルダに<br>
+「動画無効.txt」もしくは「DisableMovie.txt」を作成すると（中身はカラでOK）<br>
+常に動画保存機能が無効になります。<br>
+<br>
+動画保存を行いたい場合は別途 OBS をインストールして 3tene を録画してください。</p>
+</blockquote>
+<h3 id="3tene-の起動中にエラーが表示されます">3tene の起動中にエラーが表示されます。</h3>
+<blockquote>
+<p>最新の 3tene を試してみてください。<br>
+<br>
+もし起動中に「Initialize Setting Error !!」が表示された場合は<br>
+設定 → システム → 全設定のリセット<br>
+で全設定をクリアすると改善する場合があります。</p>
+</blockquote>
+<h3 id="3tene-pro版-が起動中に強制終了されます">3tene (Pro版) が起動中に強制終了されます。</h3>
+<blockquote>
+<p>SteamVR の動作が不安定な場合に起こる事があるようです。<br>
+SteamVR を終了し、VR 機器の接続（認識）を切った状態で起動してみてください。</p>
+</blockquote>
+<h3 id="フェイストラッキングの開始ボタンが無効状態で押せません">フェイストラッキングの開始ボタンが無効状態で押せません！</h3>
+<blockquote>
+<p>最新の 3tene を試してみてください。<br>
+<br>
+3tene が VRM の読み込みに失敗すると発生します。<br>
+<br>
+VCランタイム 2015-2019 (x64) をインストールすると改善する可能性があります。<br>
+<a href="https://support.microsoft.com/ja-jp/help/2977003/the-latest-supported-visual-c-downloads" target="_blank">Visual C++ 再頒布可能パッケージ 2015-2019</a>より vc_redist.x64.exe をダウンロードしてください。</p>
+</blockquote>
+<h3 id="フェイストラッキングを使うとモデルの頭が回転します">フェイストラッキングを使うとモデルの頭が回転します。</h3>
+<blockquote>
+<p>2019/03/29 顔が回転してしまう不具合を修正。<br>
+2019/08/09 再度修正を行いました。<br>
+最新の 3tene を試してみてください。</p>
+</blockquote>
 <h3 id="3tene-を非アクティブにしてしばらくすると画面更新が止まったりチラツキます">3tene を非アクティブにしてしばらくすると画面更新が止まったりチラツキます。</h3>
 <blockquote>
 <p>2019/04/18 チラツキの対策を行いました。<br>
 最新の 3tene を試してみてください。</p>
+</blockquote>
+<h3 id="leapmotion-の鏡の動作が正しく反映されません">LeapMotion の鏡の動作が正しく反映されません。</h3>
+<blockquote>
+<p><S>今後、修正を行う予定です。</S>
+3tene V4 以降をお使いください。</p>
+</blockquote>
+<h3 id="azure-kinect-が正常に動作しません">Azure Kinect が正常に動作しません。</h3>
+<blockquote>
+<p>「Visual Studio 2015 の Visual C++ 再頒布可能パッケージ」がインストールされている必要があります。<br>
+また、3teneKinect を日本語が含まれるパスに配置すると正常に動作せず、プレビューが真っ白になります。<br>
+<font color="Blue">※日本語のアカウント名を使用している場合には特に注意してください。</font><br>
+Kinect は USB 3.x に対応したポートに接続する必要があります。（USB 2.0 では Kinect を認識しません。）<br>
+NVIDIA 製のグラフィックボードが必要になります。（GeForce GTX 1070 など。Intel、AMD 非対応。）</p>
+</blockquote>
+<h3 id="vr-が動作しません">VR が動作しません。</h3>
+<blockquote>
+<p>別途、SteamVR のインストールが必要です。<br>
+<br>
+SteamVR のインストール後に 3tene を起動します。<br>
+3tene → アバターの調整 → 設定 → 操作方法を「VR」に変更します。<br>
+3tene → 設定 → VR → ゴーグルやトラッカーの部位設定を行います。</p>
+</blockquote>
+<h3 id="htc-vive-から-htc-vive-pro-に交換したら動きません">HTC Vive から HTC Vive Pro に交換したら動きません。</h3>
+<blockquote>
+<p>SteamVR が極端に古い場合はアップデートが必要です。<br>
+<br>
+アップグレード版でゴーグルとリンクボックスを交換した場合は<br>
+コントローラの再ペアリングをする必要があります。<br>
+<br>
+フルセット版の場合はペアリングとルームの再設定が必要です。</p>
+</blockquote>
+<h3 id="自作した-vrm-の表情を変更すると目や口が２重に表示されてしまいます">自作した VRM の表情を変更すると目や口が２重に表示されてしまいます。</h3>
+<blockquote>
+<p>3tene では VR に対応している為、VRM は First Person に対応している必要があります。<br>
+VRM を First Person に対応させるか、「Third Person Only」に設定変更を行い、<br>
+First Person を無効にしてください。</p>
+</blockquote>
+<h3 id="realsense--nuitrack-が動作せずプレビューが真っ白です">RealSense + Nuitrack が動作せず、プレビューが真っ白です。</h3>
+<blockquote>
+<p>アクティベーションが完了していないか他のソフトと競合しています。<br>
+<a href="Nuitrack.html">こちら</a> で手順を確認してください。</p>
+</blockquote>
+<h3 id="intel-core-2000-番台の内蔵グラフィックを使用していますが描画が崩れる事があります">Intel Core 2000 番台の内蔵グラフィックを使用していますが描画が崩れる事があります。</h3>
+<blockquote>
+<p>Intel Core 2000 番台に搭載されている GPU (内蔵グラフィック) は対象外となります。<br>
+<br>
+Intel Core シリーズの内蔵グラフィックを使用する場合は 4000 番台以降が対応となります。<br>
+※MacBook (Pro, Air 含む) 2011、2012 は対象外となります。<br>
+<br>
+デスクトップPCであればグラフィックボード(GPU) を追加する事で改善される可能性はありますが、<br>
+グラフィックボードの追加および交換は自己責任となります。<br>
+<font color="Blue">※DirectX 11 以降に対応したグラフィックボードを使用してください。</font><br>
+<br>
+<a href="required.html">動作環境</a></p>
 </blockquote>
 
 </body>

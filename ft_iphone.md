@@ -25,68 +25,26 @@
 ><font color="Blue">3teneFT 1.1.0 以降</font>は <font color="Red">3tene v1.10.20 2020/02/14 以降との組み合わせ</font>で動作します。
 
 
-### 3tene と 3teneFT の接続について
+### 3tene とスマートフォンの接続について
 
->3tene と 3teneFT を接続するには iPhone の通信方法を WiFi に切り替える必要があります。  
->キャリア通信(docomo、au、SoftBank)のインターネット経由では接続ができません。  
+><font color="Red">3tene との接続にはネットワークの知識が必要になります。</font>  
 >\
-><font color="Blue">PC とルーターを接続し、そのルーターの WiFi に iPhone を接続してください。</font>  
->※3teneFT を利用する iPhone を PC と同じネットワークに接続する必要があります。  
+>3tene とスマートフォンを接続するにはスマートフォンの<font color="blue">通信方法を WiFi に切り替える必要</font>があります。  
+>キャリア通信(docomo、au、SoftBank、楽天)のインターネット経由では接続ができません。  
 >\
->![画像](image/ft_iphonex_howto_01.jpg "")  
+>下記の３点を確認してください。  
+>・PC とスマートフォンが同じネットワーク (SSID) に接続されている。  
+>・ルーターが機器間通信を許可している。  
+>・3tene (PC) 側のセキュリティソフトでファイアウォールが適切に設定されている。  
 >\
->また、 PC のセキュリティソフトのファイアウォールが有効の場合に  
-><font color="Red">3tene と 3teneFT の接続がブロックされる事があります。</font>  
->使用している<font color="Blue">セキュリティソフト</font>のファイアウォール設定を変更する事で  
->通信が可能になります。  
->\
->ファイアウォールの設定には<font color="Red">完全に無効</font>にする方法と  
-><font color="Red">指定したアプリのみブロック対象外</font>にする設定が用意されている場合がほとんどです。  
->\
-><font color="Red">ファイアウォールの完全無効はリスクを伴う</font>ので利用する場合は初回確認時のみとして、  
->3teneFT との接続確認が取れてからは<font color="Blue"> 3tene の通信の許可や、ブロック対象外</font>の設定を  
->セキュリティソフトに追加して利用するようにしてください。
-
-### ファイアウォールの設定を行う手順
-
-><font color="Red">ファイアウォールは通信（接続要求含む）を開始している状態で設定を無効にしても  
->即座に無効にはなりません。</font>  
->\
-><font color="Blue">対象(PCおよびスマートフォン等)が完全に通信を行っていない状態で実行してください。</font>  
->※3tene(PC) および 3teneFT(iPhone) は起動していない状態をお勧めします。  
->\
->下記の操作手順で試してみてください。  
->\
-><font color="Blue">1. 3teneFT が起動している場合は完全に終了させる。</font>  
-><font color="Blue">2. PC を再起動する。</font>  
-><font color="Blue">3. ファイアウォールの設定を行う。  
->　※3tene がブロックされない個別登録もしくは完全無効。</font>  
-><font color="Blue">4. 3tene を起動する。IPアドレスを確認する。</font>  
-><font color="Blue">5. 3teneFT を起動する。PC の IP アドレスを設定する。</font>  
-><font color="Blue">6. 3tene のフェイストラッキング(iPhone)を開始する。</font>  
-><font color="Blue">7. 3teneFT の接続を開始する。</font>  
->\
->Windows Defender および ESET のファイアウォール設定は下記ページに記載しています。  
->[セキュリティソフトについて](AboutSecuritySoft.html)
-
-### セキュリティソフト公式サイトへのリンク
-
->セキュリティソフトによってはファイアウォールの設定を行う場合に  
-><font color="Blue">IP アドレス、ポート番号やプロトコル(TCP、UDP等)</font>を指定する必要があります。  
->\
->各セキュリティソフトの詳しい情報はそれぞれの公式サイトなどを確認してください。  
->\
->Windows Defender ファイアウォール の設定は<a href="https://support.microsoft.com/ja-jp/help/4028544/windows-10-turn-windows-defender-firewall-on-or-off" target="_blank">こちら</a>  
->アバスト <a href="https://www.avast.co.jp/" target="_blank">公式サイト</a>  
->ウイルスバスター <a href="https://virusbuster.jp/" target="_blank">公式サイト</a>  
->カスペルスキー <a href="https://www.kaspersky.co.jp/" target="_blank">公式サイト</a>  
->ノートン <a href="https://jp.norton.com/" target="_blank">公式サイト</a>  
->マカフィー <a href="https://www.mcafee.com/japan/home/" target="_blank">公式サイト</a>  
->ESET <a href="https://eset-info.canon-its.jp/" target="_blank">公式サイト</a>
+><font color="Red">ネットワーク設定の確認については[こちら](network.html)を参照してください。</font>
 
 
 ### 3teneFT側でIPアドレスの設定
 
+><font color="Red">※PC を再起動するとIPアドレスの値は変わる場合がありますが</font>  
+>　<font color="Red">ルーターから割り当てられるIPアドレスを固定化する事で対策が可能です。</font>  
+>\
 >まずは 3teneFT に入力するIPアドレスを 3tene から確認します。  
 >設定 → 「情報」タブを選択してIPアドレスを表示します。  
 >\
@@ -96,8 +54,6 @@
 >\
 >アダプタが複数ある場合は１つづつ入力して試すか、下記のアプリを試してみてください。  
 >\
-><font color="Red">※PC を再起動するとIPアドレスの値は変わる場合がありますが</font>  
->　<font color="Red">ルーターから割り当てられるIPアドレスを固定化する事で対策が可能です。</font>
 
 
 >#### 3tene のIPアドレスが複数ある場合の確認方法

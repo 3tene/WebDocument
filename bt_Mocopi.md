@@ -18,6 +18,21 @@
 ><a href="https://play.google.com/store/apps/details?id=com.sony.mocopi&hl=ja&gl=US" target="_blank"><img src="image/google-play-badge.png" width="200" height=""/></a>  
 
 
+### 3tene とスマートフォンの接続について
+
+><font color="Red">3tene との接続にはネットワークの知識が必要になります。</font>  
+>\
+>3tene とスマートフォンを接続するにはスマートフォンの<font color="blue">通信方法を WiFi に切り替える必要</font>があります。  
+>キャリア通信(docomo、au、SoftBank、楽天)のインターネット経由では接続ができません。  
+>\
+>下記の３点を確認してください。  
+>・PC とスマートフォンが同じネットワーク (SSID) に接続されている。  
+>・ルーターが機器間通信を許可している。  
+>・3tene (PC) 側のセキュリティソフトでファイアウォールが適切に設定されている。  
+>\
+><font color="Red">ネットワーク設定の確認については[こちら](network.html)を参照してください。</font>
+
+
 ### 使い方
 
 >mocopi を利用するには下記の手順で進める必要があります。  
@@ -34,6 +49,7 @@
 >\
 >3tene の<font color="blue">設定「情報」に表示されている IP アドレス</font>を mocopi 専用アプリに入力します。  
 >![画像](image/mocopi_bt_01.png "")  
+><font color="red">※アダプタが複数ある場合は１つづつ入力して試してみてください。</font>  
 >\
 >専用アプリの操作 → 設定 → PC接続設定 → IPアドレス入力 → OK  
 >![画像](image/mocopi_app_01.png "")  
@@ -46,4 +62,5 @@
 >
 >3. <font color="blue">3tene のトラッキングを開始</font>して動作するのを確認する。  
 >![画像](image/mocopi_bt_03.png "")  
+>
 

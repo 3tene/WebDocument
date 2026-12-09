@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>network.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<link rel="stylesheet" href="style2.css" type="text/css">
+</head>
+<body>
+<h2 id="スマートフォンiphone-との連携について">スマートフォン(iPhone) との連携について</h2>
+<blockquote>
+<p>3tene は iPhone にインストールした 3teneFT や mocopi アプリと連携します。<br>
+<br>
+<font color="red">3tene との接続にはネットワークの知識が必要になります。</font></p>
+</blockquote>
+<h3 id="3tene-とスマートフォンの接続について">3tene とスマートフォンの接続について</h3>
+<blockquote>
+<p>3tene とスマートフォンを接続するにはスマートフォンの<font color="blue">通信方法を WiFi に切り替える必要</font>があります。<br>
+キャリア通信(docomo、au、SoftBank、楽天)のインターネット経由では接続ができません。<br>
+<br>
+<font color="blue">PC とルーターを接続し、そのルーターの WiFi にスマートフォンを接続してください。</font><br>
+※3tene と連携するスマートフォンを PC と同じネットワーク (SSID) に接続する必要があります。<br>
+<br>
+<img src="image/ft_iphonex_howto_01.jpg" alt="画像"><br>
+<br>
+また、 PC のセキュリティソフトのファイアウォールが有効の場合に<br>
+<font color="red">3tene とスマホアプリ(3teneFT, mocopiアプリ)の接続がブロックされる事があります。</font><br>
+使用している<font color="blue">セキュリティソフト</font>のファイアウォール設定を変更する事で<br>
+通信が可能になります。<br>
+<br>
+ファイアウォールの設定には<font color="red">完全に無効</font>にする方法と<br>
+<font color="red">指定したアプリのみブロック対象外</font>にする設定が用意されている場合がほとんどです。<br>
+<br>
+<font color="red">ファイアウォールの完全無効はリスクを伴う</font>ので利用する場合は初回確認時のみとして、<br>
+3teneFT との接続確認が取れてからは<font color="blue"> 3tene の通信の許可や、ブロック対象外</font>の設定を<br>
+セキュリティソフトに追加して利用するようにしてください。</p>
+</blockquote>
+<h3 id="ルーターの設定を確認する">ルーターの設定を確認する</h3>
+<blockquote>
+<p><font color="red">AP 隔離が有効</font>だと同じネットワーク (SSID) でも接続できない可能性があります。<br>
+<font color="blue">ルーターの設定で、接続端末同士の通信を禁止する機能です。</font><br>
+<br>
+PC → インターネット：可能<br>
+スマホ → インターネット：可能<br>
+PC → スマホ：不可<br>
+スマホ → PC：不可<br>
+<br>
+<font color="red">※AP 隔離はメーカーによって機能名称が異なります。</font><br>
+・AP Isolation<br>
+・プライバシーセパレーター<br>
+・クライアントアイソレーション<br>
+・無線端末間通信禁止<br>
+・SSID内通信禁止<br>
+<br>
+また、ゲスト SSID では同じ WiFi に接続した端末同士の通信を禁止している場合もあります。</p>
+</blockquote>
+<h3 id="ファイアウォールの設定を行う手順">ファイアウォールの設定を行う手順</h3>
+<blockquote>
+<p><font color="red">ファイアウォールは通信を開始している状態（接続要求含む）で設定を無効にしても<br>
+即座に無効にはなりません。</font><br>
+<br>
+<font color="blue">対象(PCおよびスマートフォン等)が完全に通信を行っていない状態で実行してください。</font><br>
+※3tene(PC) およびスマホアプリが起動していない状態をお勧めします。<br>
+<br>
+下記の操作手順で試してみてください。<br>
+<br>
+<font color="blue">1. スマホアプリが起動している場合は完全に終了させる。</font><br>
+<font color="blue">2. PC を再起動する。</font><br>
+<font color="blue">3. ファイアウォールの設定を行う。<br>
+　※3tene がブロックされない個別登録もしくは完全無効。</font><br>
+<font color="blue">4. 3tene を起動する。IPアドレスを確認する。</font><br>
+<font color="blue">5. スマホアプリを起動する。PC の IP アドレスを設定する。</font><br>
+<font color="blue">6. 3tene のフェイストラッキング(iPhone)を開始する。</font><br>
+<font color="blue">7. スマホアプリの接続を開始する。</font><br>
+<br>
+Windows Defender および ESET のファイアウォール設定は下記ページに記載しています。<br>
+<a href="AboutSecuritySoft.html">セキュリティソフトについて</a></p>
+</blockquote>
+<h3 id="セキュリティソフト公式サイトへのリンク">セキュリティソフト公式サイトへのリンク</h3>
+<blockquote>
+<p>セキュリティソフトによってはファイアウォールの設定を行う場合に<br>
+<font color="blue">IP アドレス、ポート番号やプロトコル(TCP、UDP等)</font>を指定する必要があります。<br>
+<br>
+各セキュリティソフトの詳しい情報はそれぞれの公式サイトなどを確認してください。<br>
+<br>
+Windows Defender ファイアウォール の設定は<a href="https://support.microsoft.com/ja-jp/help/4028544/windows-10-turn-windows-defender-firewall-on-or-off" target="_blank">こちら</a><br>
+アバスト <a href="https://www.avast.co.jp/" target="_blank">公式サイト</a><br>
+ウイルスバスター <a href="https://virusbuster.jp/" target="_blank">公式サイト</a><br>
+カスペルスキー <a href="https://www.kaspersky.co.jp/" target="_blank">公式サイト</a><br>
+ノートン <a href="https://jp.norton.com/" target="_blank">公式サイト</a><br>
+マカフィー <a href="https://www.mcafee.com/japan/home/" target="_blank">公式サイト</a><br>
+ESET <a href="https://eset-info.canon-its.jp/" target="_blank">公式サイト</a></p>
+</blockquote>
+<h3 id="スマホアプリでipアドレスの設定">スマホアプリでIPアドレスの設定</h3>
+<blockquote>
+<p><font color="red">※PC を再起動するとIPアドレスの値は変わる場合がありますが</font><br>
+　<font color="red">ルーターから割り当てられるIPアドレスを固定化する事で対策が可能です。</font><br>
+<br>
+まずはスマートフォンのアプリに入力するIPアドレスを 3tene から確認します。<br>
+設定 → 「情報」タブを選択してIPアドレスを表示します。<br>
+<br>
+<font color="red">3teneFREE は対応していないのでIPアドレスの項目は表示されません。</font><br>
+<br>
+<img src="image/ft_iphonex_howto_02.png" alt="画像"><br>
+<br>
+アダプタが複数ある場合は１つづつ入力して試すか、下記のアプリを試してみてください。</p>
+</blockquote>
+<blockquote>
+<h4 id="3tene-のipアドレスが複数ある場合の確認方法">3tene のIPアドレスが複数ある場合の確認方法</h4>
+</blockquote>
+<blockquote>
+<p>iPhone にネットワーク検索アプリをインストールします。<br>
+<a href="https://itunes.apple.com/jp/app/inet-network-scanner/id340793353?mt=8" target="_blank">iNet – Network scanner</a><br>
+<a href="https://itunes.apple.com/jp/app/fing-network-scanner/id430921107?mt=8" target="_blank">Fing</a><br>
+<br>
+上記のアプリでネットワーク検索を行い、3tene 側で表示されているIPアドレスと<br>
+同一のIPアドレスが検索結果にあれば、その値を 3teneFT に入力します。<br>
+<br>
+みつからない場合は iPhone の接続されているネットワークグループに問題があります。</p>
+</blockquote>
+<h3 id="スマートフォンとの接続ができない場合の確認方法">スマートフォンとの接続ができない場合の確認方法</h3>
+<blockquote>
+<p>iPhone に Ping アプリをインストールします。<br>
+IPアドレスに Ping を送信して応答があるかを確認してください。<br>
+<br>
+→ 応答が無い場合はネットワークグループの接続が正しくありません。<br>
+　　1. WiFi 接続やルーターへの接続、ルーター設定を確認してください。<br>
+　　2. ルーターが不要なテザリング接続を試してみてください。<br>
+<br>
+→ 応答がある場合はセキュリティで弾かれている可能性があります。<br>
+　　1. セキュリティソフトの設定（ファイアウォール等）を確認してください。<br>
+　　2. ルーターのセキュリティ関連の設定を確認してください。</p>
+</blockquote>
+
+</body>
+</html>
