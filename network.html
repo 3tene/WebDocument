@@ -8,7 +8,7 @@
 <body>
 <h2 id="スマートフォンiphone-との連携について">スマートフォン(iPhone) との連携について</h2>
 <blockquote>
-<p>3tene は iPhone にインストールした 3teneFT や mocopi アプリと連携します。<br>
+<p>3tene はスマートフォンにインストールした 3teneFT や mocopi アプリと連携可能です。<br>
 <br>
 <font color="red">3tene との接続にはネットワークの知識が必要になります。</font></p>
 </blockquote>
@@ -20,7 +20,7 @@
 <font color="blue">PC とルーターを接続し、そのルーターの WiFi にスマートフォンを接続してください。</font><br>
 ※3tene と連携するスマートフォンを PC と同じネットワーク (SSID) に接続する必要があります。<br>
 <br>
-<img src="image/ft_iphonex_howto_01.jpg" alt="画像"><br>
+<img src="image/network_howto_01.png" alt="画像"><br>
 <br>
 また、 PC のセキュリティソフトのファイアウォールが有効の場合に<br>
 <font color="red">3tene とスマホアプリ(3teneFT, mocopiアプリ)の接続がブロックされる事があります。</font><br>
@@ -36,13 +36,18 @@
 </blockquote>
 <h3 id="ルーターの設定を確認する">ルーターの設定を確認する</h3>
 <blockquote>
-<p><font color="red">AP 隔離が有効</font>だと同じネットワーク (SSID) でも接続できない可能性があります。<br>
+<p><font color="red">IPv6 (64bit) 専用のネットワーク</font>だと接続できません。<br>
+<br>
+<font color="red">AP 隔離が有効</font>だと同じネットワーク (SSID) でも接続できない可能性があります。<br>
 <font color="blue">ルーターの設定で、接続端末同士の通信を禁止する機能です。</font><br>
 <br>
 PC → インターネット：可能<br>
 スマホ → インターネット：可能<br>
 PC → スマホ：不可<br>
 スマホ → PC：不可<br>
+<br>
+ゲスト用や初期設定の SSID では同じ WiFi に接続した端末同士の通信を禁止している場合もあります。<br>
+<font color="red">※SSID 名が GUEST (ゲスト)等</font>。<br>
 <br>
 <font color="red">※AP 隔離はメーカーによって機能名称が異なります。</font><br>
 ・AP Isolation<br>
@@ -51,7 +56,7 @@ PC → スマホ：不可<br>
 ・無線端末間通信禁止<br>
 ・SSID内通信禁止<br>
 <br>
-また、ゲスト SSID では同じ WiFi に接続した端末同士の通信を禁止している場合もあります。</p>
+AP 隔離が無効のネットワーク (SSID) を利用してください。</p>
 </blockquote>
 <h3 id="ファイアウォールの設定を行う手順">ファイアウォールの設定を行う手順</h3>
 <blockquote>
@@ -98,14 +103,13 @@ ESET <a href="https://eset-info.canon-its.jp/" target="_blank">公式サイト</
 まずはスマートフォンのアプリに入力するIPアドレスを 3tene から確認します。<br>
 設定 → 「情報」タブを選択してIPアドレスを表示します。<br>
 <br>
-<font color="red">3teneFREE は対応していないのでIPアドレスの項目は表示されません。</font><br>
+<font color="blue">アダプタが複数表示される</font>場合は１つづつ入力して試してみてください。<br>
+<font color="red">※3teneFREE は対応していないのでIPアドレスの項目は表示されません。</font><br>
 <br>
-<img src="image/ft_iphonex_howto_02.png" alt="画像"><br>
-<br>
-アダプタが複数ある場合は１つづつ入力して試すか、下記のアプリを試してみてください。</p>
+<img src="image/ft_iphonex_howto_02.png" alt="画像"></p>
 </blockquote>
 <blockquote>
-<h4 id="3tene-のipアドレスが複数ある場合の確認方法">3tene のIPアドレスが複数ある場合の確認方法</h4>
+<h4 id="3tene-のipアドレスが複数ある場合の確認方法iphone">3tene のIPアドレスが複数ある場合の確認方法(iPhone)</h4>
 </blockquote>
 <blockquote>
 <p>iPhone にネットワーク検索アプリをインストールします。<br>
@@ -117,7 +121,7 @@ ESET <a href="https://eset-info.canon-its.jp/" target="_blank">公式サイト</
 <br>
 みつからない場合は iPhone の接続されているネットワークグループに問題があります。</p>
 </blockquote>
-<h3 id="スマートフォンとの接続ができない場合の確認方法">スマートフォンとの接続ができない場合の確認方法</h3>
+<h3 id="スマートフォンiphoneとの接続ができない場合の確認方法">スマートフォン(iPhone)との接続ができない場合の確認方法</h3>
 <blockquote>
 <p>iPhone に Ping アプリをインストールします。<br>
 IPアドレスに Ping を送信して応答があるかを確認してください。<br>

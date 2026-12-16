@@ -1,6 +1,6 @@
 ## スマートフォン(iPhone) との連携について
 
->3tene は iPhone にインストールした 3teneFT や mocopi アプリと連携します。  
+>3tene はスマートフォンにインストールした 3teneFT や mocopi アプリと連携可能です。  
 >\
 ><font color="red">3tene との接続にはネットワークの知識が必要になります。</font>
 >
@@ -13,7 +13,7 @@
 ><font color="blue">PC とルーターを接続し、そのルーターの WiFi にスマートフォンを接続してください。</font>  
 >※3tene と連携するスマートフォンを PC と同じネットワーク (SSID) に接続する必要があります。  
 >\
->![画像](image/ft_iphonex_howto_01.jpg "")  
+>![画像](image/network_howto_01.png "")  
 >\
 >また、 PC のセキュリティソフトのファイアウォールが有効の場合に  
 ><font color="red">3tene とスマホアプリ(3teneFT, mocopiアプリ)の接続がブロックされる事があります。</font>  
@@ -29,6 +29,8 @@
 
 ### ルーターの設定を確認する
 
+><font color="red">IPv6 (64bit) 専用のネットワーク</font>だと接続できません。  
+>\
 ><font color="red">AP 隔離が有効</font>だと同じネットワーク (SSID) でも接続できない可能性があります。  
 ><font color="blue">ルーターの設定で、接続端末同士の通信を禁止する機能です。</font>  
 >\
@@ -37,6 +39,9 @@
 >PC → スマホ：不可  
 >スマホ → PC：不可  
 >\
+>ゲスト用や初期設定の SSID では同じ WiFi に接続した端末同士の通信を禁止している場合もあります。  
+><font color="red">※SSID 名が GUEST (ゲスト)等</font>。  
+>\
 ><font color="red">※AP 隔離はメーカーによって機能名称が異なります。</font>  
 >・AP Isolation  
 >・プライバシーセパレーター  
@@ -44,7 +49,7 @@
 >・無線端末間通信禁止  
 >・SSID内通信禁止  
 >\
->また、ゲスト SSID では同じ WiFi に接続した端末同士の通信を禁止している場合もあります。  
+>AP 隔離が無効のネットワーク (SSID) を利用してください。
 >
 
 ### ファイアウォールの設定を行う手順
@@ -93,14 +98,13 @@
 >まずはスマートフォンのアプリに入力するIPアドレスを 3tene から確認します。  
 >設定 → 「情報」タブを選択してIPアドレスを表示します。  
 >\
-><font color="red">3teneFREE は対応していないのでIPアドレスの項目は表示されません。</font>  
+><font color="blue">アダプタが複数表示される</font>場合は１つづつ入力して試してみてください。  
+><font color="red">※3teneFREE は対応していないのでIPアドレスの項目は表示されません。</font>  
 >\
 >![画像](image/ft_iphonex_howto_02.png "")  
->\
->アダプタが複数ある場合は１つづつ入力して試すか、下記のアプリを試してみてください。  
 >
 
->#### 3tene のIPアドレスが複数ある場合の確認方法
+>#### 3tene のIPアドレスが複数ある場合の確認方法(iPhone)
 
 >iPhone にネットワーク検索アプリをインストールします。  
 ><a href="https://itunes.apple.com/jp/app/inet-network-scanner/id340793353?mt=8" target="_blank">iNet – Network scanner</a>  
@@ -111,7 +115,7 @@
 >\
 >みつからない場合は iPhone の接続されているネットワークグループに問題があります。  
 
-### スマートフォンとの接続ができない場合の確認方法
+### スマートフォン(iPhone)との接続ができない場合の確認方法
 
 >iPhone に Ping アプリをインストールします。  
 >IPアドレスに Ping を送信して応答があるかを確認してください。  
